@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Website planning document for Utah Outdoor Explorer, a guide to Utah trails and outdoor destinations.">
+  <meta name="author" content="David Hue">
+  <title>Utah Outdoor Explorer | Website Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="siteplan.css">
+</head>
+
+<body>
+  <header class="plan-header">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 100 100" role="img" aria-label="Utah Outdoor Explorer logo">
+        <circle cx="50" cy="50" r="45" fill="#F4E8C1" stroke="#243238" stroke-width="5"/>
+        <path d="M13 68 38 32l11 16 9-12 29 32H13Z" fill="#1F5D50"/>
+        <path d="m38 32 5 20-15-7 10-13Zm20 4 10 32H54l4-32Z" fill="#A84A32"/>
+        <circle cx="50" cy="50" r="6" fill="#3A86A8"/>
+      </svg>
+      <div>
+        <p class="eyebrow">WDD 131 Website Plan</p>
+        <h1>Utah Outdoor Explorer</h1>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="plan-section" aria-labelledby="site-name">
+      <h2 id="site-name">Site Name</h2>
+      <p><strong>Utah Outdoor Explorer</strong></p>
+      <p>
+        This name clearly identifies the geographic focus and the type of experience
+        the site provides. It suggests a practical guide for visitors who want to
+        explore Utah's outdoor destinations.
+      </p>
+      <p><strong>Optional domain:</strong> <code>utah-outdoor-explorer.org</code></p>
+    </section>
+
+    <section class="plan-section" aria-labelledby="site-purpose">
+      <h2 id="site-purpose">Site Purpose</h2>
+      <p>
+        Utah Outdoor Explorer will help residents and visitors discover hiking trails,
+        compare destinations, learn about trip difficulty and weather considerations,
+        and save locations for future outings. The site will include featured
+        destinations, a searchable trail guide, and trip-planning tools.
+      </p>
+    </section>
+
+    <section class="plan-section" aria-labelledby="scenarios">
+      <h2 id="scenarios">Scenarios</h2>
+      <ul>
+        <li>Which easy trails near Salt Lake City are suitable for a family outing?</li>
+        <li>What should I know about trail difficulty, weather, and packing before hiking?</li>
+        <li>Which Utah destination is best for a scenic hike during a short weekend trip?</li>
+      </ul>
+    </section>
+
+    <section class="plan-section" aria-labelledby="color-schema">
+      <h2 id="color-schema">Color Schema</h2>
+      <div class="color-grid">
+        <div class="color-swatch pine">
+          <strong>Pine Green</strong>
+          <code>#1F5D50</code>
+          <span>Used for the header, headings, and navigation.</span>
+        </div>
+        <div class="color-swatch sand">
+          <strong>Sand</strong>
+          <code>#F4E8C1</code>
+          <span>Used for page backgrounds and logo details.</span>
+        </div>
+        <div class="color-swatch rust">
+          <strong>Rust</strong>
+          <code>#A84A32</code>
+          <span>Used for buttons, accents, and emphasis.</span>
+        </div>
+        <div class="color-swatch charcoal">
+          <strong>Charcoal</strong>
+          <code>#243238</code>
+          <span>Used for body text and outlines.</span>
+        </div>
+        <div class="color-swatch sky">
+          <strong>Sky Blue</strong>
+          <code>#3A86A8</code>
+          <span>Used for cards and informational highlights.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="typography">
+      <h2 id="typography">Typography</h2>
+      <dl class="font-list">
+        <div>
+          <dt>Montserrat</dt>
+          <dd>
+            Used for the site name, headings, navigation, buttons, and other
+            prominent labels.
+          </dd>
+        </div>
+        <div>
+          <dt class="body-font-example">Roboto</dt>
+          <dd>
+            Used for paragraphs, lists, form labels, captions, and general
+            page content.
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="plan-section wireframes" aria-labelledby="wireframes">
+      <h2 id="wireframes">Wireframes</h2>
+      <p>
+        The home page will present an introductory hero, featured Utah destinations,
+        trip-planning information, and a simple footer.
+      </p>
+
+      <div class="wireframe-grid">
+        <figure>
+          <figcaption><strong>Mobile Home Page</strong></figcaption>
+          <div class="wireframe mobile" role="img" aria-label="Mobile home page wireframe">
+            <div class="wf-header">
+              <span class="wf-logo">Logo</span>
+              <span class="wf-menu">Menu</span>
+            </div>
+            <div class="wf-hero">
+              <span>Hero image</span>
+              <strong>Title &amp; action</strong>
+            </div>
+            <div class="wf-heading">Featured destinations</div>
+            <div class="wf-mobile-cards">
+              <div>Card 1</div>
+              <div>Card 2</div>
+              <div>Card 3</div>
+            </div>
+            <div class="wf-feature">Trip planning feature</div>
+            <div class="wf-footer">Footer</div>
+          </div>
+        </figure>
+
+        <figure>
+          <figcaption><strong>Desktop Home Page</strong></figcaption>
+          <div class="wireframe desktop" role="img" aria-label="Desktop home page wireframe">
+            <div class="wf-header">
+              <span class="wf-logo">Logo / site name</span>
+              <span class="wf-menu">Navigation links</span>
+            </div>
+            <div class="wf-hero">
+              <span>Large hero image</span>
+              <strong>Title &amp; action</strong>
+            </div>
+            <div class="wf-heading">Featured destinations</div>
+            <div class="wf-desktop-cards">
+              <div>Card 1</div>
+              <div>Card 2</div>
+              <div>Card 3</div>
+            </div>
+            <div class="wf-content">
+              <div>Trip planning content</div>
+              <aside>Planning sidebar</aside>
+            </div>
+            <div class="wf-footer">Footer with references link</div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="planned-pages">
+      <h2 id="planned-pages">Planned Project Pages</h2>
+      <ul>
+        <li><strong>Home:</strong> Featured destinations, introduction, and navigation.</li>
+        <li><strong>Explore:</strong> Filterable destination cards for trails and locations.</li>
+        <li><strong>Plan a Visit:</strong> Packing guidance and a personalized trip-planning form.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Utah Outdoor Explorer | Website Planning Document</p>
+  </footer>
+</body>
+
+</html>
