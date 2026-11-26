@@ -1,13 +1,3 @@
-:root {
-  --navy: #16324f;
-  --blue: #246b94;
-  --gold: #f2b544;
-  --cream: #fffaf0;
-  --ink: #1d2a33;
-  --white: #ffffff;
-  --error: #a32929;
-}
-
 * {
   box-sizing: border-box;
 }
@@ -17,20 +7,20 @@ body {
   margin: 0;
   display: flex;
   flex-direction: column;
-  color: var(--ink);
-  background: var(--cream);
+  color: #1d2a33;
+  background: #fffaf0;
   font-family: "Roboto", Arial, sans-serif;
   line-height: 1.5;
 }
 
 .site-header {
   padding: 1rem max(1rem, calc((100% - 46rem) / 2));
-  background: var(--navy);
-  border-bottom: 0.35rem solid var(--gold);
+  background: #16324f;
+  border-bottom: 0.35rem solid #f2b544;
 }
 
 .site-title {
-  color: var(--white);
+  color: #ffffff;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 1.35rem;
   font-weight: 700;
@@ -52,18 +42,18 @@ legend,
 
 h1 {
   margin: 0 0 1.25rem;
-  color: var(--navy);
+  color: #16324f;
   line-height: 1.2;
 }
 
 .review-form,
 .confirmation {
   padding: clamp(1rem, 4vw, 2rem);
-  background: var(--white);
+  background: #ffffff;
   border: 1px solid #9babb7;
-  border-top: 0.5rem solid var(--blue);
+  border-top: 0.5rem solid #246b94;
   border-radius: 0.45rem;
-  box-shadow: 0 0.35rem 1.1rem rgb(29 42 51 / 10%);
+  box-shadow: 0 0.35rem 1.1rem #d6dde2;
 }
 
 .form-field,
@@ -78,12 +68,12 @@ fieldset {
 
 label,
 legend {
-  color: var(--navy);
+  color: #16324f;
   font-weight: 700;
 }
 
 .required {
-  color: var(--error);
+  color: #a32929;
 }
 
 .optional,
@@ -100,11 +90,10 @@ textarea {
   width: 100%;
   min-height: 2.75rem;
   padding: 0.65rem 0.75rem;
-  color: var(--ink);
-  background: var(--white);
+  color: #1d2a33;
+  background: #ffffff;
   border: 2px solid #7a8a95;
   border-radius: 0.25rem;
-  font: inherit;
 }
 
 textarea {
@@ -114,9 +103,9 @@ textarea {
 select:focus,
 input:focus,
 textarea:focus {
-  outline: 3px solid rgb(36 107 148 / 35%);
+  outline: 3px solid #a9cadb;
   outline-offset: 2px;
-  border-color: var(--blue);
+  border-color: #246b94;
 }
 
 fieldset {
@@ -170,20 +159,20 @@ legend {
   display: grid;
   place-items: center;
   cursor: pointer;
-  color: var(--navy);
-  background: var(--cream);
+  color: #16324f;
+  background: #fffaf0;
   border: 2px solid #7a8a95;
   border-radius: 0.25rem;
 }
 
 .rating-options input:checked + label {
-  color: var(--navy);
-  background: var(--gold);
-  border-color: var(--navy);
+  color: #16324f;
+  background: #f2b544;
+  border-color: #16324f;
 }
 
 .rating-options input:focus-visible + label {
-  outline: 3px solid rgb(36 107 148 / 45%);
+  outline: 3px solid #7faec4;
   outline-offset: 2px;
 }
 
@@ -194,7 +183,7 @@ legend {
 input[type="checkbox"] {
   width: 1.15rem;
   height: 1.15rem;
-  accent-color: var(--blue);
+  accent-color: #246b94;
 }
 
 .submit-button {
@@ -203,8 +192,8 @@ input[type="checkbox"] {
   border: 0;
   border-radius: 0.25rem;
   padding: 0.75rem 1.25rem;
-  color: var(--white);
-  background: var(--navy);
+  color: #ffffff;
+  background: #16324f;
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.5;
@@ -219,7 +208,7 @@ input.submit-button {
 
 .submit-button:hover,
 .submit-button:focus {
-  background: var(--blue);
+  background: #246b94;
 }
 
 .confirmation {
@@ -234,8 +223,8 @@ input.submit-button {
   display: grid;
   margin: 0 auto 1rem;
   place-items: center;
-  color: var(--white);
-  background: var(--blue);
+  color: #ffffff;
+  background: #246b94;
   border-radius: 50%;
   font-size: 2rem;
   font-weight: 700;
@@ -246,7 +235,7 @@ input.submit-button {
 }
 
 .review-count {
-  color: var(--navy);
+  color: #16324f;
   font-size: 1.1rem;
 }
 
@@ -269,7 +258,7 @@ input.submit-button {
 }
 
 .review-summary dt {
-  color: var(--navy);
+  color: #16324f;
   font-weight: 700;
 }
 
@@ -293,8 +282,8 @@ input.submit-button {
 footer {
   margin-top: auto;
   padding: 1.25rem;
-  color: var(--white);
-  background: var(--navy);
+  color: #ffffff;
+  background: #16324f;
   text-align: center;
 }
 
