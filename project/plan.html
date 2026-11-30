@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a personalized Utah hiking trip checklist and packing plan.">
+  <meta name="author" content="David Hue">
+  <title>Plan a Visit | Utah Outdoor Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Utah Outdoor Explorer home"><span class="brand-mark" aria-hidden="true">▲</span><span><strong>Utah</strong><small>Outdoor Explorer</small></span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="explore.html">Explore</a><a class="active" href="plan.html" aria-current="page">Plan a Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-heading">
+      <p class="eyebrow">Trip preparation</p>
+      <h1>Plan a safer, smoother visit</h1>
+      <p>Tell us about your outing and receive a tailored gear checklist.</p>
+    </section>
+
+    <section class="section form-layout" aria-labelledby="form-heading">
+      <div>
+        <h2 id="form-heading">Trip details</h2>
+        <form id="trip-form">
+          <label for="destination">Destination
+            <input id="destination" name="destination" type="text" required maxlength="60" placeholder="Example: Zion Canyon">
+          </label>
+          <label for="trip-date">Trip date
+            <input id="trip-date" name="trip-date" type="date" required>
+          </label>
+          <fieldset>
+            <legend>Difficulty</legend>
+            <label class="radio-label"><input type="radio" name="difficulty" value="Easy" required> Easy</label>
+            <label class="radio-label"><input type="radio" name="difficulty" value="Moderate"> Moderate</label>
+            <label class="radio-label"><input type="radio" name="difficulty" value="Challenging"> Challenging</label>
+          </fieldset>
+          <fieldset>
+            <legend>Weather and season</legend>
+            <label class="radio-label"><input type="radio" name="season" value="Summer" required> Summer or hot</label>
+            <label class="radio-label"><input type="radio" name="season" value="Winter"> Winter or cold</label>
+            <label class="radio-label"><input type="radio" name="season" value="Mild"> Mild season</label>
+          </fieldset>
+          <label for="people">Number of people
+            <input id="people" name="people" type="number" min="1" max="20" value="1" required>
+          </label>
+          <button class="button" type="submit">Create my checklist</button>
+        </form>
+      </div>
+      <aside class="trip-result" aria-live="polite">
+        <p class="eyebrow">Your checklist</p>
+        <h2 id="checklist-heading">Ready when you are</h2>
+        <p id="checklist-summary">Complete the form to get a personalized packing plan.</p>
+        <ul id="checklist"></ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><p><strong>Utah Outdoor Explorer</strong></p><p>&copy; <span id="current-year"></span> David Hue</p></div>
+    <a href="references.html">References</a>
+  </footer>
+</body>
+</html>
